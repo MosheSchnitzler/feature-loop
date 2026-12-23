@@ -1,0 +1,19 @@
+{
+  "name": "feature-loop",
+  "description": "Ship a list of features and bugs with teams of agents. Each item gets a manager, a coder and three reviewers in its own git worktree.",
+  "author": {
+    "name": "Moshe Schnitzler",
+    "url": "https://github.com/MosheSchnitzler"
+  },
+  "homepage": "https://github.com/MosheSchnitzler/feature-loop",
+  "repository": "https://github.com/MosheSchnitzler/feature-loop",
+  "license": "MIT",
+  "dependencies": [
+    "code-review-and-quality",
+    "codebase-design",
+    "ui-ux-pro-max",
+    "web-design-guidelines",
+    "asd-ste100",
+    "i-have-adhd"
+  ]
+}

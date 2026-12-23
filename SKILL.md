@@ -24,7 +24,7 @@ The orchestrator does no code work. If the orchestrator needs facts about the co
 
 ## Skills this skill uses
 
-Do this check before step 1. Look for each skill in your list of available skills, in `.claude/skills/` and in `~/.claude/skills/`. If a skill is missing, show the user its install command. Ask the user to install it or to continue without it. If the user continues without it, tell each manager to skip that skill.
+Do this check before step 1. Look for each skill in your list of available skills, in `.claude/skills/`, in `~/.claude/skills/` and in the output of `claude plugin list`. A skill from a plugin has the plugin name in front, for example `asd-ste100:asd-ste100`. If a skill is missing, show the user its install command. Ask the user to install it or to continue without it. If the user continues without it, tell each manager to skip that skill.
 
 | Skill | Used for | Install |
 |---|---|---|
@@ -35,7 +35,7 @@ Do this check before step 1. Look for each skill in your list of available skill
 | `asd-ste100` | Texts that a user sees | `npx skills add danyuchn/asd-ste100-skill --skill asd-ste100` |
 | `i-have-adhd` | Commit messages and PR descriptions | `npx skills add ayghri/i-have-adhd --skill i-have-adhd` |
 
-Agents cannot start `i-have-adhd` with the Skill tool. They must read its `SKILL.md` file.
+Agents cannot start `i-have-adhd` with the Skill tool. They must read its `SKILL.md` file. Find the path of that file and give it to each manager. For a plugin, the file is in `~/.claude/plugins/cache/`.
 
 The `run` and `security-review` skills and the `Explore` agent are part of Claude Code.
 

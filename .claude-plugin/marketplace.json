@@ -1,0 +1,80 @@
+{
+  "name": "feature-loop",
+  "description": "The feature-loop skill and the skills it uses. Each skill comes from its author's own repo, at a pinned commit.",
+  "owner": {
+    "name": "Moshe Schnitzler",
+    "url": "https://github.com/MosheSchnitzler"
+  },
+  "plugins": [
+    {
+      "name": "feature-loop",
+      "description": "Ship a list of features and bugs with teams of agents.",
+      "source": "./"
+    },
+    {
+      "name": "code-review-and-quality",
+      "description": "Code review on five axes. By Addy Osmani.",
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/addyosmani/agent-skills.git",
+        "path": "skills/code-review-and-quality",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488"
+      }
+    },
+    {
+      "name": "codebase-design",
+      "description": "Vocabulary for the design of deep modules. By Matt Pocock.",
+      "homepage": "https://github.com/mattpocock/skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mattpocock/skills.git",
+        "path": "skills/engineering/codebase-design",
+        "sha": "349eb107553f051004ac8fb48323ba4e0e804193"
+      }
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "UI and UX design data and rules. By nextlevelbuilder.",
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+        "path": ".claude/skills/ui-ux-pro-max",
+        "sha": "babcba7506f82f64221d38b2899698dcd046bced"
+      }
+    },
+    {
+      "name": "web-design-guidelines",
+      "description": "Checks web UI code against interface guidelines. By Vercel.",
+      "homepage": "https://github.com/vercel-labs/agent-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills/web-design-guidelines",
+        "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+      }
+    },
+    {
+      "name": "asd-ste100",
+      "description": "Rewrites ambiguous English as Simplified Technical English. By danyuchn.",
+      "homepage": "https://github.com/danyuchn/asd-ste100-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/danyuchn/asd-ste100-skill.git",
+        "sha": "3ff5599c02129656008d3775dbbb53dba60873f8"
+      }
+    },
+    {
+      "name": "i-have-adhd",
+      "description": "Shapes text for a reader with ADHD. By Ayoub G.",
+      "homepage": "https://github.com/ayghri/i-have-adhd",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ayghri/i-have-adhd.git",
+        "path": "skills/i-have-adhd",
+        "sha": "658a9d0ff51e087300d864d8fa3569426337f997"
+      }
+    }
+  ]
+}

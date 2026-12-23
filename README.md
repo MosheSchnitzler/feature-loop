@@ -14,8 +14,23 @@ Your main session only plans the order, starts the teams and asks you questions.
 
 ## Install
 
+**As a Claude Code plugin (recommended).** This also installs the six other skills it uses:
+
+```bash
+claude plugin marketplace add MosheSchnitzler/feature-loop
+claude plugin install feature-loop@feature-loop
+```
+
+**With `npx skills`.** This tool does not install the other skills by itself, so add them too:
+
 ```bash
 npx skills add MosheSchnitzler/feature-loop
+npx skills add addyosmani/agent-skills --skill code-review-and-quality
+npx skills add mattpocock/skills --skill codebase-design
+npx skills add nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max
+npx skills add vercel-labs/agent-skills --skill web-design-guidelines
+npx skills add danyuchn/asd-ste100-skill --skill asd-ste100
+npx skills add ayghri/i-have-adhd --skill i-have-adhd
 ```
 
 You need:
@@ -32,6 +47,8 @@ You need:
 2. Fix: the login page is blank on phones
 ```
 
+If you installed the plugin, the full name is `/feature-loop:feature-loop`.
+
 Teams run one at a time by default. To run more at once:
 
 ```
@@ -44,7 +61,11 @@ Each item starts at least 5 agents, so long lists use a lot of tokens.
 
 ## Other skills it uses
 
-feature-loop uses six other skills for reviews, design and writing. It checks for them when it starts. If one is missing, it shows you the install command, and you can also continue without it. The list is in [SKILL.md](SKILL.md#skills-this-skill-uses).
+feature-loop uses six other skills for reviews, design and writing. Each one belongs to its own author. The list is in [SKILL.md](SKILL.md#skills-this-skill-uses).
+
+The plugin installs each skill from its author's repo, at a fixed commit, so a change in that repo does not change your copy. The commits are in [marketplace.json](.claude-plugin/marketplace.json).
+
+feature-loop checks for these skills when it starts. If one is missing, it shows you the install command, and you can also continue without it.
 
 ## License
 
